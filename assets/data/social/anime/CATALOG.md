@@ -136,7 +136,7 @@ Do not edit it manually.
 | bgm-455836 | 旅途危机！圣芙蕾雅号特别事件 | planned | `items/bgm-455836.json` | https://bgm.tv/subject/455836 |
 | bgm-489820 | 乱马1/2 | planned | `items/bgm-489820.json` | https://bgm.tv/subject/489820 |
 | bgm-44675 | 马丁的早晨 | completed | `items/bgm-44675.json` | https://bgm.tv/subject/44675 |
-| bgm-25961 | 猫和老鼠（1965年电视版） | completed | `items/bgm-25961.json` | https://bgm.tv/subject/25961 |
+| bgm-25961 | 猫和老鼠（1965电视版） | completed | `items/bgm-25961.json` | https://bgm.tv/subject/25961 |
 | bgm-400117 | 萌学园之萌骑士传奇 | completed | `items/bgm-400117.json` | https://bgm.tv/subject/400117 |
 | bgm-189936 | 梦幻西游之化境飞升 | completed | `items/bgm-189936.json` | https://bgm.tv/subject/189936 |
 | bgm-189937 | 梦幻西游之雷怒危机 | completed | `items/bgm-189937.json` | https://bgm.tv/subject/189937 |
@@ -210,7 +210,7 @@ Do not edit it manually.
 | bgm-25587 | 甜心格格 | completed | `items/bgm-25587.json` | https://bgm.tv/subject/25587 |
 | bgm-403642 | 兔子帮 | completed | `items/bgm-403642.json` | https://bgm.tv/subject/403642 |
 | bgm-74628 | 伪恋 | planned | `items/bgm-74628.json` | https://bgm.tv/subject/74628 |
-| bgm-114758 | 伪恋： | planned | `items/bgm-114758.json` | https://bgm.tv/subject/114758 |
+| bgm-114758 | 伪恋: | planned | `items/bgm-114758.json` | https://bgm.tv/subject/114758 |
 | bgm-234349 | 卫宫家今天的饭 | planned | `items/bgm-234349.json` | https://bgm.tv/subject/234349 |
 | bgm-385209 | 为美好的世界献上爆焰！ | planned | `items/bgm-385209.json` | https://bgm.tv/subject/385209 |
 | bgm-135275 | 为美好的世界献上祝福！ | planned | `items/bgm-135275.json` | https://bgm.tv/subject/135275 |
